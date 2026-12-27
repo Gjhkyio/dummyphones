@@ -1,0 +1,7 @@
+# Excluded per project decision
+/tools/
+/data/
+
+# FreeCAD backup files
+*.FCBak
+__pycache__/
